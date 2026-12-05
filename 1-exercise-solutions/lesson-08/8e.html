@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 40px;
+            margin-bottom: 25px;
+        }
+
+        input {
+            display: block;
+            background-color: rgb(240, 240, 240);
+            border: none;
+            margin-bottom: 10px;
+            padding-top: 15px;
+            padding-bottom: 15px;
+            padding-left: 20px;
+            padding-right: 20px;
+            font-size: 16px;
+            width: 400px;
+        }
+
+        .request-now {
+        background-color:rgb(0, 0, 0);
+        color: white;
+        border: none;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        padding-left: 15px;
+        padding-right: 15px;
+        cursor: pointer;
+        transition: opacity 0.15s;
+    }
+
+    .request-now:active {
+        opacity: 0.8;
+    }
+
+    .schedule-later {
+        background-color: rgb(214, 209, 209);
+        color: black;
+        border: none;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        padding-left: 15px;
+        padding-right: 15px;
+        cursor: pointer;
+        transition: opacity 0.15s;
+    }
+
+    .schedule-later:active {
+        opacity: 0.8;
+    }
+    </style>
+
+    <p>Request a ride now</p>
+    <input type="text" class="" placeholder="Enter pickup location">
+    <input type="text" class="" placeholder="Enter destination">
+
+    <button class="request-now">Request now</button>
+    <button class="schedule-later">Schedule for later</button>
+</body>
+</html>
