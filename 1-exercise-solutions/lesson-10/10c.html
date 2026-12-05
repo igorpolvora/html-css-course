@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de vídeos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        body {
+            font-family: Roboto, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Layout vertical: uma linha de vídeo embaixo da outra */
+        .video-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            width: 800px;
+        }
+
+        /* Layout horizontal: thumbnail | informações */
+        .video-row {
+            display: flex;
+            align-items: flex-start;  /* texto alinhado ao topo da imagem */
+            gap: 16px;
+        }
+
+        .thumbnail {
+            width: 345px;
+            flex-shrink: 0;           /* impede a imagem de encolher */
+        }
+
+        .thumbnail img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            display: block;           /* remove o espacinho embaixo da img */
+        }
+
+        /* Layout vertical: título, canal, estatísticas */
+        .video-info {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .video-title {
+            font-size: 24px;
+            font-weight: 500;
+            line-height: 32px;
+            color: rgb(20, 20, 20);
+            margin-bottom: 8px;
+        }
+
+        .video-channel,
+        .video-stats {
+            font-size: 18px;
+            line-height: 28px;
+            color: rgb(96, 96, 96);
+        }
+    </style>
+    <div class="video-list">
+
+        <div class="video-row">
+            <div class="thumbnail">
+                <img src="thumbnail-01.jpg" alt="Self-taught">
+            </div>
+            <div class="video-info">
+                <div class="video-title">How to compete against CS degrees (as a self-taught dev)</div>
+                <div class="video-channel">SuperSimpleDev</div>
+                <div class="video-stats">1.5K views • 4 months ago</div>
+            </div>
+        </div>
+
+        <div class="video-row">
+            <div class="thumbnail">
+                <img src="thumbnail-01.jpg" alt="Which language">
+            </div>
+            <div class="video-info">
+                <div class="video-title">Which programming language to learn first 2022 (with charts)</div>
+                <div class="video-channel">SuperSimpleDev</div>
+                <div class="video-stats">5.7K views • 11 months ago</div>
+            </div>
+        </div>
+
+        <div class="video-row">
+            <div class="thumbnail">
+                <img src="thumbnail-01.jpg" alt="What is Frontend">
+            </div>
+            <div class="video-info">
+                <div class="video-title">Frontend web development - a complete overview (2021)</div>
+                <div class="video-channel">SuperSimpleDev</div>
+                <div class="video-stats">1K views • 4 months ago</div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

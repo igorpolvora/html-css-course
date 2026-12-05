@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .post {
+            display: flex;
+            align-items: center;      
+            padding: 12px;
+            width: 450px;
+        }
+
+        .profile-picture {
+            margin-right: 12px;
+        }
+
+        .cat {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;        
+            display: block;
+        }
+
+        .info {
+            flex: 1;                  
+        }
+
+        .name {
+            font-size: 20px;
+            font-weight: bold;
+            color: rgb(30, 30, 30);
+        }
+
+        .bio {
+            font-size: 18px;
+            color: rgb(140, 140, 140);
+        }
+
+        .stats {
+            font-size: 14px;
+            color: rgb(140, 140, 140);
+        }
+
+        .button-tweet {
+            background-color: rgb(66, 150, 240);
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="post">
+        <div class="profile-picture">
+            <img class="cat" src="cat.jpg" alt="Cat">
+        </div>
+
+        <div class="info">
+            <div class="name">oliver</div>
+            <div class="bio">the cat</div>
+            <div class="stats">Popular</div>
+        </div>
+
+        <div class="follow">
+            <button class="button-tweet">Follow</button>
+        </div>
+    </div>
+</body>
+</html>
