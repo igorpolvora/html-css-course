@@ -3,189 +3,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="YouTube home page clone built with HTML and CSS.">
+    <meta name="color-scheme" content="light dark">
+    <title>YouTube Clone</title>
 
-    <title>Youtube Clone</title>
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header">
+    <!-- Permite a quem usa teclado pular direto para o conteúdo -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
+    <header class="header">
         <div class="left-section">
-            <img class="hamburger-menu" src="assets/hamburger-menu.svg" alt="">
-            <img class="youtube-logo" src="assets/you-tube-logo.png" alt="">
-        </div>
-
-        <div class="middle-section">
-            <input class="search-bar" type="text" placeholder="Search">
-
-            <button class="button-search">
-                <img class="icon-search" src="assets/icon-search.svg" alt="">
+            <button class="icon-button" type="button" aria-label="Guide">
+                <img class="icon" src="assets/hamburger-menu.svg" alt="">
             </button>
-            <button class="button-mic">
-                <img class="icon-mic" src="assets/icon-mic.svg" alt="">
+            <a href="#"><img class="youtube-logo" src="assets/you-tube-logo.png" alt="YouTube"></a>
+        </div>
+
+        <form class="middle-section" role="search" action="#">
+            <label class="visually-hidden" for="search">Search</label>
+            <input class="search-bar" id="search" name="q" type="search" placeholder="Search">
+
+            <button class="button-search has-tooltip" type="submit" aria-label="Search">
+                <img class="icon" src="assets/icon-search.svg" alt="">
+                <span class="tooltip" aria-hidden="true">Search</span>
             </button>
+            <button class="button-mic has-tooltip" type="button" aria-label="Search with your voice">
+                <img class="icon" src="assets/icon-mic.svg" alt="">
+                <span class="tooltip" aria-hidden="true">Search with your voice</span>
+            </button>
+        </form>
+
+        <div class="right-section">
+            <button class="icon-button has-tooltip hide-mobile" type="button" aria-label="Create">
+                <img class="icon" src="assets/icon-camera.svg" alt="">
+                <span class="tooltip" aria-hidden="true">Create</span>
+            </button>
+            <button class="icon-button hide-mobile" type="button" aria-label="YouTube apps">
+                <img class="icon" src="assets/icon-apps.svg" alt="">
+            </button>
+            <button class="icon-button" type="button" aria-label="Notifications, 3 new">
+                <img class="icon" src="assets/icon-notifications.svg" alt="">
+                <span class="notifications-count" aria-hidden="true">3</span>
+            </button>
+            <a href="#" aria-label="Your channel">
+                <img class="avatar avatar--small" src="assets/profile-elon.jfif" alt="">
+            </a>
+        </div>
+    </header>
+
+    <nav class="sidebar" aria-label="Main">
+        <a class="sidebar-link" href="#" aria-current="page">
+            <img class="icon" src="assets/icon-home.svg" alt="">
+            <span>Home</span>
+        </a>
+        <a class="sidebar-link" href="#">
+            <img class="icon" src="assets/icon-explore.svg" alt="">
+            <span>Explore</span>
+        </a>
+        <a class="sidebar-link" href="#">
+            <img class="icon" src="assets/icon-subscriptions.svg" alt="">
+            <span>Subscriptions</span>
+        </a>
+        <a class="sidebar-link" href="#">
+            <img class="icon" src="assets/icon-smart.svg" alt="">
+            <span>Originals</span>
+        </a>
+        <a class="sidebar-link" href="#">
+            <img class="icon" src="assets/icon-music.svg" alt="">
+            <span>YouTube Music</span>
+        </a>
+        <a class="sidebar-link" href="#">
+            <img class="icon" src="assets/icon-video-library.svg" alt="">
+            <span>Library</span>
+        </a>
+    </nav>
+
+    <main id="main-content">
+        <div class="chips" role="group" aria-label="Video filters">
+            <button class="chip" type="button" aria-pressed="true">All</button>
+            <button class="chip" type="button" aria-pressed="false">Programming</button>
+            <button class="chip" type="button" aria-pressed="false">Music</button>
+            <button class="chip" type="button" aria-pressed="false">Gaming</button>
+            <button class="chip" type="button" aria-pressed="false">Live</button>
+            <button class="chip" type="button" aria-pressed="false">Podcasts</button>
+            <button class="chip" type="button" aria-pressed="false">News</button>
+            <button class="chip" type="button" aria-pressed="false">Recently uploaded</button>
         </div>
 
-        <div class="right-section"> 
-            <img class="icon-camera" src="assets/icon-camera.svg" alt="">
-            <img class="icon-apps" src="assets/icon-apps.svg" alt="">
-            <div class="icon-notifications-container">
-                <img class="icon-notifications" src="assets/icon-notifications.svg" alt="">
-                <div class="notifications-count">
-                    3
+        <section class="video-grid" aria-label="Recommended videos">
+            <article class="video-preview">
+                <a class="thumbnail-row" href="#" tabindex="-1" aria-hidden="true">
+                    <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="" loading="lazy">
+                    <span class="video-time">6:31:16</span>
+                </a>
+                <div class="video-info-grid">
+                    <img class="avatar" src="assets/profile-picture.jpg" alt="">
+                    <div class="video-info">
+                        <h3 class="video-title"><a href="#">HTML &amp; CSS Full Course - Beginner to Pro</a></h3>
+                        <p class="video-author">SuperSimpleDev</p>
+                        <p class="video-stats">20M views &middot; 4y ago</p>
+                    </div>
                 </div>
-            </div>
-            <img class="profile-elon" src="assets/profile-elon.jfif" alt="">
-        </div>
-        
-    </div>
+            </article>
 
-    <div class="sidebar">
-        <div class="sidebar-link">
-            <img src="assets/icon-home.svg" alt="">
-        </div>
-        <div class="sidebar-link">
-            <img src="assets/icon-explore.svg" alt="">
-        </div>
-        <div class="sidebar-link">
-            <img src="assets/icon-subscriptions.svg" alt="">
-        </div>
-        <div class="sidebar-link">
-            <img src="assets/icon-smart.svg" alt="">
-        </div>
-        <div class="sidebar-link">
-            <img src="assets/icon-music.svg" alt="">
-        </div>
-        <div class="sidebar-link">
-            <img src="assets/icon-video-library.svg" alt="">
-        </div>
-    </div>
-
-    <div class="video-grid">
-        <div class="video-preview">
-    
-        <div class="thumbnail-row">
-            <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="">
-            <div class="video-time">6:31:16</div>
-        </div>
-
-        <div class="video-info-grid">
-            <div class="channel-picture">
-                <img class="profile-picture" src="assets/profile-picture.jpg" alt="profile-picture">
-            </div>
-            <div class="video-info">
-                <p class="video-title">HTML & CSS Full Course - Beginner to Pro</p>
-                <p class="video-author">SuperSimpleDev</p>
-                <p class="video-stats">20M views &#183; 4y ago</p>
-            </div>
-        </div>
-
-        </div>
-
-        <div class="video-preview">
-        
-            <div class="thumbnail-row">
-                <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="">
-                <div class="video-time">6:31:16</div>
-            </div>
-
-            <div class="video-info-grid">
-                <div class="channel-picture">
-                    <img class="profile-picture" src="assets/profile-picture.jpg" alt="profile-picture">
+            <article class="video-preview">
+                <a class="thumbnail-row" href="#" tabindex="-1" aria-hidden="true">
+                    <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="" loading="lazy">
+                    <span class="video-time">6:31:16</span>
+                </a>
+                <div class="video-info-grid">
+                    <img class="avatar" src="assets/profile-picture.jpg" alt="">
+                    <div class="video-info">
+                        <h3 class="video-title"><a href="#">JavaScript Full Course for Beginners - Learn Programming from Scratch in a Single Video</a></h3>
+                        <p class="video-author">SuperSimpleDev</p>
+                        <p class="video-stats">8.4M views &middot; 3y ago</p>
+                    </div>
                 </div>
-                <div class="video-info">
-                    <p class="video-title">HTML & CSS Full Course - Beginner to Pro</p>
-                    <p class="video-author">SuperSimpleDev</p>
-                    <p class="video-stats">20M views &#183; 4y ago</p>
+            </article>
+
+            <article class="video-preview">
+                <a class="thumbnail-row" href="#" tabindex="-1" aria-hidden="true">
+                    <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="" loading="lazy">
+                    <span class="video-time">6:31:16</span>
+                </a>
+                <div class="video-info-grid">
+                    <img class="avatar" src="assets/profile-picture.jpg" alt="">
+                    <div class="video-info">
+                        <h3 class="video-title"><a href="#">Python Tutorial for Beginners</a></h3>
+                        <p class="video-author">SuperSimpleDev</p>
+                        <p class="video-stats">12M views &middot; 2y ago</p>
+                    </div>
                 </div>
-            </div>
+            </article>
 
-        </div>
-
-        <div class="video-preview">
-        
-            <div class="thumbnail-row">
-                <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="">
-                <div class="video-time">6:31:16</div>
-            </div>
-
-            <div class="video-info-grid">
-                <div class="channel-picture">
-                    <img class="profile-picture" src="assets/profile-picture.jpg" alt="profile-picture">
+            <article class="video-preview">
+                <a class="thumbnail-row" href="#" tabindex="-1" aria-hidden="true">
+                    <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="" loading="lazy">
+                    <span class="video-time">6:31:16</span>
+                </a>
+                <div class="video-info-grid">
+                    <img class="avatar" src="assets/profile-picture.jpg" alt="">
+                    <div class="video-info">
+                        <h3 class="video-title"><a href="#">Git &amp; GitHub Crash Course</a></h3>
+                        <p class="video-author">SuperSimpleDev</p>
+                        <p class="video-stats">3.1M views &middot; 1y ago</p>
+                    </div>
                 </div>
-                <div class="video-info">
-                    <p class="video-title">HTML & CSS Full Course - Beginner to Pro</p>
-                    <p class="video-author">SuperSimpleDev</p>
-                    <p class="video-stats">20M views &#183; 4y ago</p>
+            </article>
+
+            <article class="video-preview">
+                <a class="thumbnail-row" href="#" tabindex="-1" aria-hidden="true">
+                    <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="" loading="lazy">
+                    <span class="video-time">6:31:16</span>
+                </a>
+                <div class="video-info-grid">
+                    <img class="avatar" src="assets/profile-picture.jpg" alt="">
+                    <div class="video-info">
+                        <h3 class="video-title"><a href="#">CSS Grid and Flexbox Explained with Real Projects</a></h3>
+                        <p class="video-author">SuperSimpleDev</p>
+                        <p class="video-stats">950K views &middot; 8 months ago</p>
+                    </div>
                 </div>
-            </div>
+            </article>
 
-        </div>
-
-        <div class="video-preview">
-        
-            <div class="thumbnail-row">
-                <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="">
-                <div class="video-time">6:31:16</div>
-            </div>
-
-            <div class="video-info-grid">
-                <div class="channel-picture">
-                    <img class="profile-picture" src="assets/profile-picture.jpg" alt="profile-picture">
+            <article class="video-preview">
+                <a class="thumbnail-row" href="#" tabindex="-1" aria-hidden="true">
+                    <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="" loading="lazy">
+                    <span class="video-time">6:31:16</span>
+                </a>
+                <div class="video-info-grid">
+                    <img class="avatar" src="assets/profile-picture.jpg" alt="">
+                    <div class="video-info">
+                        <h3 class="video-title"><a href="#">How I Would Learn to Code (If I Started Over)</a></h3>
+                        <p class="video-author">SuperSimpleDev</p>
+                        <p class="video-stats">1.2M views &middot; 2 weeks ago</p>
+                    </div>
                 </div>
-                <div class="video-info">
-                    <p class="video-title">HTML & CSS Full Course - Beginner to Pro</p>
-                    <p class="video-author">SuperSimpleDev</p>
-                    <p class="video-stats">20M views &#183; 4y ago</p>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="video-preview">
-        
-            <div class="thumbnail-row">
-                <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="">
-                <div class="video-time">6:31:16</div>
-            </div>
-
-            <div class="video-info-grid">
-                <div class="channel-picture">
-                    <img class="profile-picture" src="assets/profile-picture.jpg" alt="profile-picture">
-                </div>
-                <div class="video-info">
-                    <p class="video-title">HTML & CSS Full Course - Beginner to Pro</p>
-                    <p class="video-author">SuperSimpleDev</p>
-                    <p class="video-stats">20M views &#183; 4y ago</p>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="video-preview">
-        
-            <div class="thumbnail-row">
-                <img class="thumbnail" src="assets/thumbnail-01.jpg" alt="">
-                <div class="video-time">6:31:16</div>
-            </div>
-
-            <div class="video-info-grid">
-                <div class="channel-picture">
-                    <img class="profile-picture" src="assets/profile-picture.jpg" alt="profile-picture">
-                </div>
-                <div class="video-info">
-                    <p class="video-title">HTML & CSS Full Course - Beginner to Pro</p>
-                    <p class="video-author">SuperSimpleDev</p>
-                    <p class="video-stats">20M views &#183; 4y ago</p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
+            </article>
+        </section>
+    </main>
 </body>
 </html>
